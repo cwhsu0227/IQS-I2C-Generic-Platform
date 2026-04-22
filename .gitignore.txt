@@ -1,0 +1,10 @@
+# Python 暫存檔
+__pycache__/
+*.pyc
+
+# 虛擬環境
+.venv/
+venv/
+
+# 如果你的 ESP32 .ino 檔也在這裡，可以忽略 Arduino 的編譯輸出
+build/

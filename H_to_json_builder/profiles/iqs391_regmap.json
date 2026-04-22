@@ -1,0 +1,36 @@
+{
+  "ic_name": "IQS391",
+  "hardware_config": {
+    "default_i2c_addr": "0x54",
+    "i2c_protocol": {
+      "addr_length_bits": 16,
+      "data_length_bits": 8,
+      "requires_rdy_pin": false
+    },
+    "status_regs": {
+      "power_mode": "0x1000",
+      "trigger_level": null
+    },
+    "commands": {
+      "ack_rst": {
+        "reg": "0x2002",
+        "bit": 0
+      }
+    },
+    "supports_linkage": false
+  },
+  "registers": {
+    "SYSTEM_SETTINGS": {"i2c_addr": 8192, "byte_pos": 0},
+    "OVER_TEMPERATURE_SETTINGS": {"i2c_addr": 8193, "byte_pos": 0},
+    "SYSTEM_CONTROL": {"i2c_addr": 8194, "byte_pos": 0},
+    "HAPTIC_CONTROL": {"i2c_addr": 8195, "byte_pos": 0},
+    "H_BRIDGE_SETUP_0": {"i2c_addr": 12288, "byte_pos": 0},
+    "H_BRIDGE_SETUP_1": {"i2c_addr": 12289, "byte_pos": 0},
+    "PWM_FREQUENCY_0": {"i2c_addr": 12290, "byte_pos": 0},
+    "PWM_FREQUENCY_1": {"i2c_addr": 12291, "byte_pos": 0},
+    "LRA_FREQUENCY_0": {"i2c_addr": 12292, "byte_pos": 0},
+    "LRA_FREQUENCY_1": {"i2c_addr": 12293, "byte_pos": 0},
+    "AUTO_RES_SETTINGS": {"i2c_addr": 12294, "byte_pos": 0},
+    "DRIVE_SETTINGS": {"i2c_addr": 12295, "byte_pos": 0}
+  }
+}

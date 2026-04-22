@@ -1,0 +1,334 @@
+{
+  "ic_name": "IQS327",
+  "hardware_config": {
+    "default_i2c_addr": "0x44",
+    "i2c_protocol": {
+      "addr_length_bits": 8,
+      "data_length_bits": 16,
+      "requires_rdy_pin": true
+    },
+    "status_regs": {
+      "power_mode": {
+        "reg": "0x10",
+        "mask": "0x0E",
+        "shift": 1,
+        "states": {
+          "0": {
+            "label": "NP (正常運作)",
+            "color": "#FFB74D"
+          },
+          "1": {
+            "label": "LP (低功耗)",
+            "color": "#FFF176"
+          },
+          "2": {
+            "label": "ULP (超低功耗)",
+            "color": "#81C784"
+          },
+          "5": {
+            "label": "HALT (暫停)",
+            "color": "#E0E0E0"
+          }
+        }
+      },
+      "trigger_level": "0x12"
+    },
+    "commands": {
+      "ack_rst": {
+        "reg": "0x20",
+        "bit": 0
+      },
+      "re_ati": {
+        "reg": "0x20",
+        "bit": 2
+      }
+    },
+    "supports_linkage": true
+  },
+  "registers": {
+    "SYSTEM_CONTROL_0": {
+      "i2c_addr": 32,
+      "byte_pos": 0
+    },
+    "SYSTEM_CONTROL_1": {
+      "i2c_addr": 32,
+      "byte_pos": 1
+    },
+    "NP_SAMPLING_RATE_0": {
+      "i2c_addr": 33,
+      "byte_pos": 0
+    },
+    "NP_SAMPLING_RATE_1": {
+      "i2c_addr": 33,
+      "byte_pos": 1
+    },
+    "LP_SAMPLING_RATE_0": {
+      "i2c_addr": 34,
+      "byte_pos": 0
+    },
+    "LP_SAMPLING_RATE_1": {
+      "i2c_addr": 34,
+      "byte_pos": 1
+    },
+    "TRANSACTION_TIMEOUT_0": {
+      "i2c_addr": 35,
+      "byte_pos": 0
+    },
+    "TRANSACTION_TIMEOUT_1": {
+      "i2c_addr": 35,
+      "byte_pos": 1
+    },
+    "NP_TIMEOUT": {
+      "i2c_addr": 36,
+      "byte_pos": 0
+    },
+    "LP_TIMEOUT": {
+      "i2c_addr": 36,
+      "byte_pos": 1
+    },
+    "BETA": {
+      "i2c_addr": 37,
+      "byte_pos": 0
+    },
+    "LTA_BETA": {
+      "i2c_addr": 37,
+      "byte_pos": 1
+    },
+    "EVENT_ENABLE": {
+      "i2c_addr": 38,
+      "byte_pos": 0
+    },
+    "OPEN_0": {
+      "i2c_addr": 38,
+      "byte_pos": 1
+    },
+    "CHANNEL_ALLOCATION": {
+      "i2c_addr": 39,
+      "byte_pos": 0
+    },
+    "CH0_SETTINGS": {
+      "i2c_addr": 48,
+      "byte_pos": 0
+    },
+    "CH0_ATI_SETTINGS": {
+      "i2c_addr": 48,
+      "byte_pos": 1
+    },
+    "CH0_RX": {
+      "i2c_addr": 49,
+      "byte_pos": 0
+    },
+    "CH0_TX": {
+      "i2c_addr": 49,
+      "byte_pos": 1
+    },
+    "CH0_DIFF_TX": {
+      "i2c_addr": 50,
+      "byte_pos": 0
+    },
+    "OPEN_1": {
+      "i2c_addr": 50,
+      "byte_pos": 1
+    },
+    "CH0_FRAC": {
+      "i2c_addr": 51,
+      "byte_pos": 0
+    },
+    "CH0_CONV_FREQ_PERIOD": {
+      "i2c_addr": 51,
+      "byte_pos": 1
+    },
+    "CH0_BASE_0": {
+      "i2c_addr": 52,
+      "byte_pos": 0
+    },
+    "CH0_BASE_1": {
+      "i2c_addr": 52,
+      "byte_pos": 1
+    },
+    "CH0_TARGET_0": {
+      "i2c_addr": 53,
+      "byte_pos": 0
+    },
+    "CH0_TARGET_1": {
+      "i2c_addr": 53,
+      "byte_pos": 1
+    },
+    "CH0_GAIN": {
+      "i2c_addr": 54,
+      "byte_pos": 0
+    },
+    "OPEN_2": {
+      "i2c_addr": 54,
+      "byte_pos": 1
+    },
+    "CH0_COMPENSATION_0": {
+      "i2c_addr": 55,
+      "byte_pos": 0
+    },
+    "CH0_COMPENSATION_1": {
+      "i2c_addr": 55,
+      "byte_pos": 1
+    },
+    "CH1_SETTINGS": {
+      "i2c_addr": 64,
+      "byte_pos": 0
+    },
+    "CH1_ATI_SETTINGS": {
+      "i2c_addr": 64,
+      "byte_pos": 1
+    },
+    "CH1_RX": {
+      "i2c_addr": 65,
+      "byte_pos": 0
+    },
+    "CH1_TX": {
+      "i2c_addr": 65,
+      "byte_pos": 1
+    },
+    "CH1_DIFF_TX": {
+      "i2c_addr": 66,
+      "byte_pos": 0
+    },
+    "OPEN_3": {
+      "i2c_addr": 66,
+      "byte_pos": 1
+    },
+    "CH1_FRAC": {
+      "i2c_addr": 67,
+      "byte_pos": 0
+    },
+    "CH1_CONV_FREQ_PERIOD": {
+      "i2c_addr": 67,
+      "byte_pos": 1
+    },
+    "CH1_BASE_0": {
+      "i2c_addr": 68,
+      "byte_pos": 0
+    },
+    "CH1_BASE_1": {
+      "i2c_addr": 68,
+      "byte_pos": 1
+    },
+    "CH1_TARGET_0": {
+      "i2c_addr": 69,
+      "byte_pos": 0
+    },
+    "CH1_TARGET_1": {
+      "i2c_addr": 69,
+      "byte_pos": 1
+    },
+    "CH1_GAIN": {
+      "i2c_addr": 70,
+      "byte_pos": 0
+    },
+    "OPEN_4": {
+      "i2c_addr": 70,
+      "byte_pos": 1
+    },
+    "CH1_COMPENSATION_0": {
+      "i2c_addr": 71,
+      "byte_pos": 0
+    },
+    "CH1_COMPENSATION_1": {
+      "i2c_addr": 71,
+      "byte_pos": 1
+    },
+    "CH0_UI_SETTINGS": {
+      "i2c_addr": 80,
+      "byte_pos": 0
+    },
+    "OPEN_5": {
+      "i2c_addr": 80,
+      "byte_pos": 1
+    },
+    "CH0_HALT_TIMEOUT": {
+      "i2c_addr": 81,
+      "byte_pos": 0
+    },
+    "CH0_ACTIVATION_TIMEOUT": {
+      "i2c_addr": 81,
+      "byte_pos": 1
+    },
+    "CH0_HALT_THRESHOLD": {
+      "i2c_addr": 82,
+      "byte_pos": 0
+    },
+    "CH0_HALT_DEBOUNCE": {
+      "i2c_addr": 82,
+      "byte_pos": 1
+    },
+    "CH0_ACTIVATION_THRESHOLD": {
+      "i2c_addr": 83,
+      "byte_pos": 0
+    },
+    "CH0_ACTIVATION_HYSTERESIS": {
+      "i2c_addr": 83,
+      "byte_pos": 1
+    },
+    "CH1_UI_SETTINGS": {
+      "i2c_addr": 96,
+      "byte_pos": 0
+    },
+    "OPEN_6": {
+      "i2c_addr": 96,
+      "byte_pos": 1
+    },
+    "CH1_HALT_TIMEOUT": {
+      "i2c_addr": 97,
+      "byte_pos": 0
+    },
+    "CH1_ACTIVATION_TIMEOUT": {
+      "i2c_addr": 97,
+      "byte_pos": 1
+    },
+    "CH1_HALT_THRESHOLD": {
+      "i2c_addr": 98,
+      "byte_pos": 0
+    },
+    "CH1_HALT_DEBOUNCE": {
+      "i2c_addr": 98,
+      "byte_pos": 1
+    },
+    "CH1_ACTIVATION_THRESHOLD": {
+      "i2c_addr": 99,
+      "byte_pos": 0
+    },
+    "CH1_ACTIVATION_HYSTERESIS": {
+      "i2c_addr": 99,
+      "byte_pos": 1
+    },
+    "LEVELS_0": {
+      "i2c_addr": 112,
+      "byte_pos": 0
+    },
+    "LEVELS_1": {
+      "i2c_addr": 112,
+      "byte_pos": 1
+    },
+    "DEAD_ZONE_0": {
+      "i2c_addr": 113,
+      "byte_pos": 0
+    },
+    "DEAD_ZONE_1": {
+      "i2c_addr": 113,
+      "byte_pos": 1
+    },
+    "DELTA_MAX_0": {
+      "i2c_addr": 114,
+      "byte_pos": 0
+    },
+    "DELTA_MAX_1": {
+      "i2c_addr": 114,
+      "byte_pos": 1
+    },
+    "ZERO_DELTA_0": {
+      "i2c_addr": 115,
+      "byte_pos": 0
+    },
+    "ZERO_DELTA_1": {
+      "i2c_addr": 115,
+      "byte_pos": 1
+    }
+  }
+}
